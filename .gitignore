@@ -1,8 +1,25 @@
+# ========================================================
+# Git Ignore - Enterprise Core Python
+# Repository: enterprise-core-python
+# ========================================================
+
+# --- Byte-compiled / Optimized / AST Cache Files ---
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyc
+*.pyo
+*.pyd
 *.so
 .Python
+
+# --- Ruff / Linter / Type Checker Caches ---
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# --- Packaging & Distribution ---
 build/
 develop-eggs/
 dist/
@@ -19,14 +36,54 @@ share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+*.whl
 MANIFEST
+
+# --- Testing & Coverage ---
 .pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+nosetests.xml
+*.cover
+
+# --- Virtual Environments ---
 .env
+.env.*
 .venv
 env/
 venv/
 ENV/
 env.bak/
 venv.bak/
+
+# --- IDEs, Editors & Workspaces ---
 .idea/
 .vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.temp
+*.sublime-project
+*.sublime-workspace
+.ipynb_checkpoints/
+
+# --- OS-Specific Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# --- Logs & Runtime Temporary Files ---
+*.log
