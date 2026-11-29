@@ -13,6 +13,10 @@ __pycache__/
 *.so
 .Python
 
+# --- Package Markers ---
+**/__init__.py
+__init__.py
+
 # --- Ruff / Linter / Type Checker Caches ---
 .ruff_cache/
 .mypy_cache/
