@@ -1,4 +1,4 @@
-"""
+﻿"""
 Setup script for enterprise-core-python.
 Enables standard pip install -e . and wheel packaging with centralized dependency versions.
 """
@@ -6,7 +6,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="enterprise-core-python",
-    version="1.0.0",
+    version="1.0.2",
     packages=find_packages(include=["enterprise_core", "enterprise_core.*"]),
     install_requires=[
         "Flask==3.1.0",
@@ -18,8 +18,5 @@ setup(
         "waitress==3.0.1",
         "pytest==8.3.3",
     ],
-    extras_require={
-        "aws": ["boto3==1.35.40"],
-    },
     python_requires=">=3.10",
 )

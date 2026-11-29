@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enterprise-core-python"
-version = "1.0.0"
+version = "1.0.2"
 description = "Internal Shared Enterprise Core Library for Python Microservices (Logging, Actuators, Errors, Interceptors, Swagger, Transitive Dependencies BOM)"
 authors = [
     { name = "Enterprise Architecture Team", email = "architecture@enterprise.internal" }
@@ -26,11 +26,6 @@ dependencies = [
     "gunicorn==23.0.0",
     "waitress==3.0.1",
     "pytest==8.3.3",
-]
-
-[project.optional-dependencies]
-aws = [
-    "boto3==1.35.40",
 ]
 
 [tool.setuptools.packages.find]

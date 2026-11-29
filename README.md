@@ -1,4 +1,4 @@
-# 🏢 Enterprise Core Python Library (`enterprise-core-python`)
+﻿# 🏢 Enterprise Core Python Library (`enterprise-core-python`)
 
 [![Version: 1.0.0](https://img.shields.io/badge/version-1.0.0-blue.svg)](pyproject.toml)
 [![Python: 3.10+](https://img.shields.io/badge/python-3.10%2B-brightgreen.svg)](https://www.python.org/)
@@ -82,10 +82,6 @@ Other enterprise microservices consume `enterprise-core-python` directly from Gi
 enterprise-core-python @ git+https://github.com/amsidhlokhande/enterprise-core-python.git@v1.0.0
 ```
 
-#### With Optional Dependencies (e.g., AWS Boto3):
-```text
-enterprise-core-python[aws] @ git+https://github.com/amsidhlokhande/enterprise-core-python.git@v1.0.0
-```
 
 #### In `pyproject.toml`:
 ```toml
